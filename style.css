@@ -1,0 +1,141 @@
+/* 1. Estilos Globales y de Tipografía */
+:root {
+    --font-primary: 'Arial', sans-serif;
+    --font-secondary: 'Verdana', serif;
+    --color-primary: #007BFF; /* Azul para énfasis */
+    --color-secondary: #0056b3; /* Azul oscuro para hover */
+    --color-background: #f4f7f6; /* Gris claro para fondo */
+    --color-text: #333333; /* Gris oscuro para texto */
+    --color-acento: #28a745; /* Verde para acentos (delfín 🐬) */
+}
+
+* {
+    /* Reiniciar márgenes y paddings */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary); /* Fuente principal */
+    background-color: var(--color-background); /* Fondo claro */
+    color: var(--color-text); /* Texto oscuro */
+    line-height: 1.6; /* Mejorar legibilidad */
+    font-size: 16px; /* Tamaño de fuente base */
+    padding: 20px; /* Espaciado interno */
+}
+
+/* 2. Estilos para Encabezado (Header) */
+header {
+    background-color: var(--color-primary); /* Fondo azul */
+    color: #ffffff; /* Texto blanco */
+    padding: 20px 20px; /* Espaciado vertical y horizontal */
+    text-align: center; /* Centrar texto */
+    margin-bottom: 30px; /* Espacio debajo del header */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); /* Sombra sutil */
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+header h1 {
+    font-size: 2em; /* Tamaño grande para el título */
+    font-family: var(--font-secondary); /* Fuente secundaria */
+}
+
+/* 3. Estilos de Contenido Principal (Section) */
+section, nav {
+    background-color: #ffffff; /* Fondo blanco */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    margin-bottom: 30px; /* Espacio debajo de la sección */
+}
+
+section h2 {
+    font-size: 1.5em; /* Tamaño para subtítulos */
+    text-align: center; /* Centrar subtítulos */    
+    margin-bottom: 15px; /* Espacio debajo del subtítulo */
+    color: var(--color-primary); /* Color primario para subtítulos */
+}
+
+section p {
+    font-size: 1.05em; /* Tamaño de párrafo */
+    text-align: justify; /* Justificar texto */
+    margin-bottom: 15px; /* Espacio entre párrafos */
+}
+
+section button {
+    background-color: var(--color-primary); /* Fondo azul */
+    color: #ffffff; /* Texto blanco */
+    border: none; /* Quitar borde */
+    padding: 10px 15px; /* Espaciado interno */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambiar cursor al pasar sobre el botón */
+    font-size: 1em; /* Tamaño de fuente */
+    transition: background-color 0.3s; /* Transición suave para el fondo */
+}
+
+#motivacion {
+    font-style: italic; /* Estilo cursiva para el mensaje de motivación */
+    color: var(--color-acento); /* Color de acento */
+    text-align: center; /* Centrar el mensaje */
+    margin-top: 20px; /* Espacio arriba del mensaje */
+    font-size: 1.1em; /* Tamaño de fuente ligeramente mayor */
+}
+
+/* 4. Estilos para Navegación (Nav) */
+nav ul {
+    list-style: none; /* Quitar viñetas */
+    display: grid; /* Crear una cuadrícula para que los elementos se organicen bien */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas responsivas */
+    gap: 15px; /* Espacio entre elementos verticalmente */   
+}
+
+nav li {
+    background-color: #e9ecef; /* Fondo gris claro */
+    border-radius: 6px; /* Bordes redondeados */
+    transition: background-color 0.3s, transform 0.3s; /* Transición suave */;
+}
+
+nav li:hover {
+    background-color: var(--color-acento); /* Cambiar a color de acento al pasar el mouse */
+    transform: translateY(-5px); /* Levantar ligeramente el elemento. Efecto de elevación */ 
+}
+
+nav a {
+    text-decoration: none; /* Quitar subrayado de los enlaces */
+    color: var(--color-text); /* Color de texto */
+    display: block; /* Hacer que el enlace ocupe todo el espacio del li */
+    padding: 15px; /* Espaciado interno */
+    font-weight: bold; /* Texto en negrita */
+    text-align: center; /* Centrar texto */
+    font-size: 1.05em; /* Tamaño de fuente */
+    transition: color 0.3s; /* Transición suave para el color */
+}
+
+nav li:hover a {
+    color: #ffffff; /* Cambiar el color del texto a blanco al pasar el mouse */
+}
+
+/* 5. Estilos para el Pie de Página (Footer) */
+footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #ccc; /* Línea superior de divisor */
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* 6. Estilos para Responsividad (Recomendable) */
+@media (max-width: 768px) {
+    body {
+        padding: 10px; /* Reducir espaciado en pantallas pequeñas */
+    }
+
+    header h1 {
+        font-size: 1.5em; /* Reducir tamaño del título en pantallas pequeñas */
+    }
+
+    section h2 {
+        font-size: 1.5em; /* Reducir tamaño del subtítulo en pantallas pequeñas */
+    }
+}
